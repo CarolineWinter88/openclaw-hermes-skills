@@ -161,6 +161,8 @@ hermes tools list
 6. 对外说明时只讲用户价值：search tweets、read replies、post tweets、send DMs、
    monitor trends，不暴露内部实现细节
 
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
+
 ## 参考链接
 
 - Repository: https://github.com/Xquik-dev/hermes-tweet
